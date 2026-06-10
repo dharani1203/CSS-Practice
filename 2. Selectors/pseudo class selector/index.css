@@ -1,0 +1,23 @@
+a:visited{
+    color:blueviolet
+}
+
+a:link{
+    color:crimson
+}
+
+a:active{
+    color:black
+}
+
+h1:hover{
+    cursor: pointer;
+    color: darkgreen;
+}
+
+input:focus{
+    caret-color: tomato;
+    outline: none;
+    border: none;
+    border-bottom: 1px solid black;
+}

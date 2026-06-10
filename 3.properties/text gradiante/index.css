@@ -1,0 +1,9 @@
+h1 {
+    font-size: 100px;
+    text-align: center;
+    background: url(https://static.vecteezy.com/system/resources/thumbnails/005/152/375/small/modern-futuristic-neon-purple-background-free-vector.jpg);
+    background-position: center;
+    background-size: cover;
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}

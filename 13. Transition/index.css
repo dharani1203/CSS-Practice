@@ -1,0 +1,14 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    transition-delay: 3s;
+    transition-duration: 10s;
+    transition-timing-function: ease-in-out;
+}
+
+div:hover{
+    transform: rotate(3600deg);
+    background: black;
+    border-radius: 50%;
+}

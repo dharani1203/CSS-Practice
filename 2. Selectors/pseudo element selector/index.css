@@ -1,0 +1,20 @@
+p::after{
+    content: "😊";
+}
+
+P::before{
+    content: "🐶";
+}
+
+P::first-line{
+    color:cornflowerblue
+}
+
+P::first-letter{
+    font-size: 100px;
+}
+
+li::marker{
+    color: seagreen;
+    content: "👉" ;
+}

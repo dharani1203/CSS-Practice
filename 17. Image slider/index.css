@@ -1,0 +1,24 @@
+section{
+    height: 600px;
+    width: 100%;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div{
+    height: 500px;
+    width: 80%;
+    animation: silder 10s timing-function delay infinite linear ;
+}
+
+@keyframes slider {
+    0%{
+    transform: translateY(0px);
+    }
+
+    20%{
+        transform: translateY(-20px);
+    }
+}

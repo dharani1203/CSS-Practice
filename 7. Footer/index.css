@@ -1,0 +1,47 @@
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+#footer-container1,
+#footer-container2,
+#footer-container3 {
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+/* LEFT → icons */
+#footer-container1 {
+    text-align: left;
+}
+
+#footer-container1 i {
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+
+#footer-container2 {
+    text-align: center;
+}
+
+#footer-container3 {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-end;
+}
+
+.footer-form input,
+.footer-form textarea {
+    width: 200px;
+}

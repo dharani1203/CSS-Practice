@@ -1,0 +1,29 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    height: 50px;
+    width: 100%;
+    background-color: #FAFAFC;
+}
+
+.sub-nav-container {
+    height: 100%;
+    width: 70%;
+    margin: 0 auto;
+    background-color: #FAFAFC;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-contents {
+    font-size: 12px;
+    color: #000;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "sf-pro-display", sans-serif;
+}

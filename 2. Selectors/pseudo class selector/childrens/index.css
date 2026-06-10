@@ -1,0 +1,27 @@
+span:last-of-type{
+    color: seagreen;
+}
+
+p:first-of-type{
+    color: violet;
+}
+
+span:first-child{
+    color: saddlebrown;
+}
+
+span:last-child{
+    color: yellow;
+}
+
+li:first-child{
+    color: tomato;
+}
+
+li:last-child{
+    color: darkcyan;
+}
+
+li:nth-child(2){
+    color: darkmagenta;
+}

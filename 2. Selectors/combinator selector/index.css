@@ -1,0 +1,15 @@
+div p {
+    background-color: lightpink;
+}
+
+div > p {
+    color: darkcyan;
+}
+
+div + p {
+    background-color: moccasin;
+}
+
+div  ~ p {
+    color: blue;
+}

@@ -1,0 +1,23 @@
+section{
+    background-color: black;
+    display: flex;
+    gap: 10px;
+    height: 300px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    justify-content: center;
+    align-items: center;
+    flex-direction: space-evenly;
+    flex-wrap: wrap;
+}
+
+div{
+
+    height: 100px;
+    width: 100px;
+    background-color: tomato;
+    padding: 1px solid white;
+    gap: 5px;
+    justify-content: flex-end;
+}
